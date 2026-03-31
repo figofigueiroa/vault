@@ -1,0 +1,4 @@
+- Verificar como o lazyvim utiliza o nvim-treesitter-textobjects:
+    - é integrado com o mini.ai?
+    - como é configurado?
+    - onde é inicializado?
